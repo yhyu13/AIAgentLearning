@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Logseq backup (如果之后用 Logseq 同步)
+.bak/
+logseq/bak/
+
+# Node（如果后续加构建工具）
+node_modules/
+dist/
+build/
+*.log
+
+# OS-generated
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+ehthumbs.db
+Desktop.ini
